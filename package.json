@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/tokuhirom/iron-forge-engine#readme",
   "dependencies": {
-    "phaser": "^3.90.0"
+    "phaser": "^4.3.0"
   },
   "devDependencies": {
     "husky": "^9.1.7",
